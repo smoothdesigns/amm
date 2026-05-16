@@ -1,0 +1,234 @@
+=== Advanced Meeting Manager (AMM) Changelog ===
+
+= 1.9.3 =
+* Resolved issue with nested <span> tags in the athlete events column by ensuring consistent use of <span> tags in both PHP and JavaScript.
+* Refined Swal alert logic for athlete event selection, adding separate confirmations for event additions and withdrawals.
+* Improved clarity and control in the athlete event selection process by providing separate Swal confirmations for distinct actions.
+* Added inline CSS loading to page-my-athletes.php using WordPress's wp_head action hook, ensuring CSS is added correctly and conditionally.
+* Corrected the generation of schedule items in the meeting meta box, adding the missing gender select element.
+* Enhanced JavaScript event handling using delegated events for improved performance and reliability.
+* Updated version number to 1.9.3.
+
+= 1.9.2 =
+* Implemented export functionality for meeting entries, allowing administrators to export data as a CSV file.
+* Added a settings page for the export feature, including a meeting selection dropdown.
+* Enhanced the main settings page with a flexbox layout, plugin information, and quick links to plugin actions.
+* Added descriptive text to the dashboard widget and export entries settings pages.
+* Replaced the WordPress admin footer on AMM settings pages with custom plugin information.
+* Improved code organization and readability.
+* Updated version number to 1.9.2.
+
+= 1.9.1 =
+* Corrected admin script enqueueing to use $hook_suffix for conditional loading on AMM settings pages.
+* Fixed issue with wp_localize_script() overwriting data due to multiple calls with the same object name.
+* Combined AJAX objects into a single object for efficient localization.
+* Updated JavaScript to reflect the combined AJAX object structure.
+* Improved debugging and error logging in admin script enqueueing and localization.
+* Removed redundant admin script enqueueing on all admin pages.
+* Updated version number to 1.9.1.
+
+= 1.9.0 =
+* Fixed issue with meeting events not being saved correctly due to incorrect array handling in the save meta box function.
+* Corrected the display of meeting event data in the meta box to prevent errors when accessing potentially non-existent array keys.
+* Implemented database table creation/update on plugin activation using a version check, ensuring the table exists even after deactivation/reactivation.
+* Added meeting ID and user ID to the database table for event registrations.
+* Modified the event registration function to save each event registration as a separate row in the database.
+* Improved error handling in the event registration function to provide more specific error messages and handle multiple errors.
+* Added data validation and sanitization for event registration.
+* Updated version number to 1.9.0.
+
+= 1.8.0 =
+* Added checkboxes to the meeting events table on the single meeting post type page.
+* Implemented event registration functionality, allowing users to register for meeting events by selecting the checkbox.
+* Created a new database table to store meeting registrations, including meeting ID, event details (name, class, gender), athlete information, and other relevant data.
+* Implemented display of registered athletes for all meeting events in the "Participants" tab on the meeting page.
+* Improved the `amm_calculate_september_age_from_dob()` function to correctly calculate the age as of September 1st.
+* Improved the `amm_calculate_class()` function to use more precise conditions for class assignments.
+* Corrected the display of athlete names in the athletes table on the registration page.
+* Corrected the calculation of September age to correctly handle birthdays on or before September 1st.
+* Corrected the class assignment logic to accurately match the specified criteria for girls and boys.
+* Updated version number to 1.8.0.
+
+= 1.7.1 =
+* Fixed issue with data-athlete-id not being populated correctly due to missing 'id' column selection in the database query. Corrected the amm_get_athletes_callback function to include the 'id' in the SELECT statement.  Further debugging and logging added to pinpoint the data flow.
+* Improved error handling in `amm_get_athletes_callback` to check for database errors and empty result sets, sending JSON errors back to the client.
+* Enhanced JavaScript logging in the `show-registration` click handler to inspect the full `athletesData` and individual `athlete` objects, as well as the `athleteId` immediately after retrieval.
+* Added explicit error message in JavaScript if `data-athlete-id` is undefined.
+* Updated PHP code to send the entire `$athletes` array as JSON for better data handling in JavaScript.
+* Updated version number to 1.7.1.
+
+= 1.7.0 =
+* Implemented dynamic population of meeting events in the athlete events modal based on the athlete's age group/class designation.
+* Added helper functions `amm_calculate_age_from_dob()` and `amm_calculate_september_age_from_dob()` to `helpers.php` for calculating athlete ages.
+* Corrected the handling of `meeting_events` meta data to prevent serialization/unserialization mismatch, ensuring proper display in the meta box.
+* Added `amm_ajax_nonce` to the AJAX call for fetching athlete events for improved security.
+* Improved the table structure and display of meeting events in the modal.
+* Updated version number to 1.7.0.
+
+= 1.6.0 =
+* Fixed AJAX responses for Add Athlete, Update Athlete, and Delete Athlete to send JSON using wp_send_json_success() and wp_send_json_error(). This resolves the "parsererror" AJAX errors and ensures proper data handling in JavaScript.
+* Added checks to amm_update_athlete_callback() and amm_delete_athlete_callback() to verify the success of the database update/delete operations before sending a success response. This prevents false positives if the database operation fails.
+* Ensured consistent use of post_id in localized script data.
+* Improved JavaScript error handling to log jqXHR.responseText for better debugging of AJAX errors.
+* Updated version number to 1.6.0.
+
+= 1.5.9 =
+* Combined the two separate edit athlete click handlers into a single, more efficient handler for both the .edit-athlete and a.edit-athlete-link elements.
+* Removed redundant code and ensured consistent data access in the combined edit athlete function.
+* Updated version number to 1.5.9.
+
+= 1.5.8 =
+* Improved error handling and logging in the get_amm_registered_athletes() function, including checking for WP_Error and logging empty data scenarios.
+* Added checks for empty data and WP_Error in the PHP code before localizing amm_registration_data.
+* Improved JavaScript error message for amm_registration_data to include data for inspection.
+* Updated version number to 1.5.8.
+
+= 1.5.7 =
+* Fixed "amm_registration_data is not defined" error by ensuring wp_localize_script() is called after wp_enqueue_script() and with the correct handle.
+* Added conditional localization of amm_registration_data to prevent errors when no athletes are found.
+* Updated version number to 1.5.7.
+
+= 1.5.6 =
+* Fixed "amm_athletes_params is not defined" error by ensuring wp_localize_script() is called after wp_enqueue_script() and with the correct handle.
+* Updated version number to 1.5.6.
+
+= 1.5.5 =
+* Combined the modal show/hide event handlers into a single, more efficient handler for all modals (#addAthleteModal, #registrationModal, #editAthleteModal).
+* Corrected the selector error in the original modal event handler code.
+* Updated version number to 1.5.5.
+
+= 1.5.4 =
+* Fixed the duplicate definition of the loadAthletes() function in amm-combined.js, resolving the double submission issue when adding athletes.
+* Ensured that there is only one $(document).ready() function in the combined JavaScript file.
+* Updated version number to 1.5.4.
+
+= 1.5.3 =
+* Combined all JS files into one (amm-combined.js) to reduce HTTP requests and improve page load times.
+* Updated enqueueing of JS files to include amm-combined.min.js.
+* Corrected and improved JavaScript functions for athlete management (add, update, delete).
+* Improved error handling and success/error messaging in AJAX requests.
+* Added athlete ownership verification to amm_update_athlete() for enhanced security.
+* Implemented input sanitization in amm_update_athlete() to prevent vulnerabilities.
+* Updated JavaScript to auto-populate the Year of Birth field based on the Date of Birth selection.
+* Fixed issue with multiple $(document).ready() calls causing duplicate event listeners and unexpected behavior.
+* Updated plugin version number to 1.5.3.
+
+= 1.5.2 =
+* Fixed persistent "amm_events_counter is not defined" error by ensuring correct inline localization placement and variable initialization.
+* Consolidated meta data retrieval in `amm_render_meeting_meta_box()` to reduce database queries.
+* Simplified HTML output using string concatenation to improve efficiency.
+* Removed redundant counter variables in JavaScript to avoid conflicts.
+* Used separate counter variables for event and schedule repeaters to prevent issues.
+* Removed redundant code and improved efficiency in `amm-ajax.js`.
+* Consolidated AJAX calls for athlete management to reduce code duplication.
+* Updated plugin version number to 1.5.2.
+* Removed redundant version retrieval function and hardcoded version number in plugin header.
+* Used `glob()` for efficient inclusion of files in `includes` directory.
+* Used `wp_scripts_get_suffix()` for automatic handling of minified vs. development versions of scripts.
+* Improved code style for consistency and readability.
+
+= 1.5.1 =
+* Fixed "Use of unassigned variable '$meeting_events'" error by retrieving meta data before use.
+* Fixed "Use of unassigned variable '$post_id'" error by passing it as a function parameter or retrieving it using `get_the_ID()`.
+* Implemented inline localization for `amm_events_counter` to ensure it's defined before JavaScript execution.
+* Explained the importance of inline localization for timing-sensitive variables.
+
+= 1.5.0 =
+* Removed the Registration tab from the meeting details page.
+* Implemented a modal that opens when the "Registration" button is clicked, displaying the list of registered athletes.
+* Modified the JavaScript to populate the athlete list within the modal.
+* Removed the `amm_load_registration_tab_content()` function from being called, but kept it for AJAX functionality.
+
+= 1.4.0 =
+* Modified the Registration tab to display a table of athletes added by the logged-in user.
+* Removed the original registration form from the tab content.
+* Implemented JavaScript to dynamically populate the athlete table in the Registration tab.
+* Added handling for missing gender, year of birth, and class values in the athlete table.
+* Improved the data checks in the JavaScript to ensure correct display.
+
+= 1.3.0 =
+* Completely restructured the Meeting Events section in the meta box, using separate input fields for Event Name, Class, and Gender.
+* Implemented a 4-column layout for the initial fields in the meta box.
+* Placed Meeting Events and Meeting Schedule fields within a full-width container in the meta box.
+* Fixed the autosave issue when interacting with the repeater fields in the meta box by using a hidden input flag.
+* Corrected the front-end display of Meeting Events to prevent the "Array" word from appearing.
+* Used wp_localize_script to pass meeting events data to JS to prevent flashing events tab.
+* Displayed Meeting Events in a table format on the front end.
+* Corrected issues with serialization and unserialization of meeting events data.
+* Improved the JavaScript code for adding and removing event items in the repeater.
+
+= 1.2.2 =
+* Fixed the issue where meeting events were displayed as "Array".
+* Corrected the serialization and unserialization of meeting events data.
+
+= 1.2.1 =
+* Corrected the saving and displaying of meeting events.
+* Meeting events are now correctly saved and displayed as a list of events with name, class, and gender.
+
+= 1.2.0 =
+* Reorganized Meet Details meta box into three columns for better layout.
+* Added class and gender designation to meeting events.
+* Modified the meeting events field to accept data in the format "Event Name | Class | Gender".
+* Removed redundant event gender and event class fields from the meta box.
+* Moved the registration tab link to a button that redirects to the "My Athletes" page.
+
+= 1.1.7 =
+* Ensured consistent versioning across the plugin header, scripts, and styles by using a separate version.txt file.
+* The $plugin_version variable is now dynamically populated from version.txt.
+
+= 1.1.6 =
+* Corrected the JavaScript event delegation for the edit links.
+* Removed default link styling from athlete names in the table.
+* Added optional hover styles to the athlete names.
+
+= 1.1.5 =
+* Adjusted the font-weight of the athlete's name in the table to match Bootstrap's fw-medium.
+* Changed the hover style of the athlete's name edit link to inherit color and remove underline.
+
+= 1.1.4 =
+* Fixed the edit link functionality for dynamically added athlete names in the table.
+* Corrected the JavaScript event delegation for the edit links.
+* Removed default link styling from athlete names in the table.
+* Added optional hover styles to the athlete names.
+
+= 1.1.3 =
+* Made athlete names in the table clickable to open the edit modal.
+* Added a middot character as a separator between the gender prefix and the athlete's name.
+* Made the athlete's full name bold in the table.
+
+= 1.1.2 =
+* Added CSS classes to gender prefixes (M/F) in the athlete table for styling.
+* Implemented styling for gender prefixes.
+
+= 1.1.1 =
+* Fixed flicker issue with z-index adjustment when modals are shown.
+* Adjusted z-index before modal transition to eliminate flicker.
+
+= 1.1.0 =
+* Added support for event gender and class restrictions.
+* Implemented athlete registration based on gender and class.
+* Improved UI of meeting details to display event gender and class.
+* Fixed issue with September age calculation.
+
+= 1.0.2 =
+* Added edit functionality for athletes.
+* Implemented SweetAlert for form submissions.
+* Adjusted z-index of header and admin bar when modals are shown.
+* Added missing Year of Birth field to athlete form.
+* Fixed gender selection issue in athlete form.
+* Improved error handling in athlete registration.
+
+= 1.0.1 =
+* Improved the display of meeting details.
+* Fixed date and time formatting issues.
+* Added "Not Set" display for empty meta fields.
+* Improved code structure and readability.
+
+= 1.0.0 =
+* Initial release of Advanced Meeting Manager.
+* Implemented basic meeting management functionality.
+* Created meta boxes for meeting details.
+* Added tabs for events, schedule, registration, and participants.
+* Implemented AJAX loading for tab content.
+* Created athlete management page with add, edit, and delete functionality.
+* Implemented basic registration functionality.

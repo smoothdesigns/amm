@@ -1,0 +1,92 @@
+100,100 Metres,Sprints,100-metres
+200,200 Metres,Sprints,200-metres
+400,400 Metres,Sprints,400-metres
+800,800 Metres,Middle/Long,800-metres
+1000,1000 Metres,Middle/Long,1000-metres
+1500,1500 Metres,Middle/Long,1500-metres
+MILE,One Mile,Middle/Long,one-mile
+2000,2000 Metres,Middle/Long,2000-metres
+3000,3000 Metres,Middle/Long,3000-metres
+5000,5000 Metres,Middle/Long,5000-metres
+5RR,5 Kilometres,Road Running,5-kilometres
+10K,10000 Metres,Middle/Long,10000-metres
+10RR,10 Kilometres,Road Running,10-kilometres
+15RR,15 Kilometres,Road Running,15-kilometres
+20K,20000 Metres,Middle/Long,20000-metres
+20RR,20 Kilometres,Road Running,20-kilometres
+HOUR,One Hour,Road Running,one-hour
+HMAR,Half Marathon,Road Running,half-marathon
+XC,Cross Country,Road Running,cross-country
+XSE,Senior Race,Road Running,senior-race
+XJ,U20 Race,Road Running,u20-race
+XC,Short Race,Road Running,short-race
+XS,Long Race,Road Running,long-race
+MIXREL,Mixed Relay,Relays,mixed-relay
+25K,25000 Metres,Middle/Long,25000-metres
+25RR,25 Kilometres,Road Running,25-kilometres
+30K,30000 Metres,Middle/Long,30000-metres
+30RR,30 Kilometres,Road Running,30-kilometres
+MAR,Marathon,Road Running,marathon
+100K,100 Kilometres,Road Running,100-kilometres
+2KSC,2000 Metres Steeplechase,Middle/Long,2000-metres-steeplechase
+3KSC,3000 Metres Steeplechase,Middle/Long,3000-metres-steeplechase
+110HJ,110m Hurdles 990cm,Hurdles,110m-hurdles-990cm
+100H,100 Metres Hurdles,Hurdles,100-metres-hurdles
+100HY,100m Hurdles 762cm,Hurdles,100m-hurdles-762cm
+110H,110 Metres Hurdles,Hurdles,110-metres-hurdles
+110HY,110m Hurdles 914cm,Hurdles,110m-hurdles-914cm
+400HY,400m Hurdles 840cm,Hurdles,400m-hurdles-840cm
+400H,400 Metres Hurdles,Hurdles,400-metres-hurdles
+HJ,High Jump,Jumps,high-jump
+PV,Pole Vault,Jumps,pole-vault
+LJ,Long Jump,Jumps,long-jump
+TJ,Triple Jump,Jumps,triple-jump
+SP,Shot Put,Throws,shot-put
+SPJ,Shot Put 6kg,Throws,shot-put-6kg
+SPY,Shot Put 5kg,Throws,shot-put-5kg
+SPYG,Shot Put 3kg,Throws,shot-put-3kg
+DT,Discus Throw,Throws,discus-throw
+DTJ,Discus Throw 1750kg,Throws,discus-throw-1750kg
+DTY,Discus Throw 1500kg,Throws,discus-throw-1500kg
+HT,Hammer Throw,Throws,hammer-throw
+HTJ,Hammer Throw 6kg,Throws,hammer-throw-6kg
+HTY,Hammer Throw 5kg,Throws,hammer-throw-5kg
+HTYG,Hammer Throw 3kg,Throws,hammer-throw-3kg
+JT,Javelin Throw,Throws,javelin-throw
+JTY,Javelin Throw 700g,Throws,javelin-throw-700g
+JTYG,Javelin Throw 500g,Throws,javelin-throw-500g
+PEN,Pentathlon,Combined,pentathlon
+HEP,Heptathlon,Combined,heptathlon
+HEPG,Heptathlon Girls,Combined,heptathlon-girls
+HEPY,Heptathlon 100mh 762cm,Combined,heptathlon-100mh-762cm
+OCTY,Octathlon Boys,Combined,octathlon-boys
+DEC,Decathlon,Combined,decathlon
+DECJ,Decathlon U20,Combined,decathlon-u20
+DECY,Decathlon Boys,Combined,decathlon-boys
+5KW,5000 Metres Race Walk,Race Walks,5000-metres-race-walk
+10KW,10000 Metres Race Walk,Race Walks,10000-metres-race-walk
+10KR,10 Kilometres Race Walk,Race Walks,10-kilometres-race-walk
+20KW,20000 Metres Race Walk,Race Walks,20000-metres-race-walk
+20KR,20 Kilometres Race Walk,Race Walks,20-kilometres-race-walk
+30KW,30000 Metres Race Walk,Race Walks,30000-metres-race-walk
+50KW,50000 Metres Race Walk,Race Walks,50000-metres-race-walk
+50KR,50 Kilometres Race Walk,Race Walks,50-kilometres-race-walk
+4X1,4x100 Metres Relay,Relays,4x100-metres-relay
+4X2,4x200 Metres Relay,Relays,4x200-metres-relay
+4X4,4x400 Metres Relay,Relays,4x400-metres-relay
+4X8,4x800 Metres Relay,Relays,4x800-metres-relay
+4X15,4x1500 Metres Relay,Relays,4x1500-metres-relay
+MEAD,Medley Relay,Relays,medley-relay
+EKID,Road Relay,Relays,road-relay
+DISMEAD,Distance Medley Relay,Relays,distance-medley-relay
+50,50 Metres,Sprints,50-metres
+60,60 Metres,Sprints,60-metres
+50H,50 Metres Hurdles,Hurdles,50-metres-hurdles
+60HY,60m Hurdles 914cm,Hurdles,60m-hurdles-914cm
+60H,60 Metres Hurdles,Hurdles,60-metres-hurdles
+60HJ,60m Hurdles 990cm,Hurdles,60m-hurdles-990cm
+60HYG,60m Hurdles 762cm,Hurdles,60m-hurdles-762cm
+PENG,Pentathlon Girls,Combined,pentathlon-girls
+HEPJ,Heptathlon U20,Combined,heptathlon-u20
+HEPB,Heptathlon Boys,Combined,heptathlon-boys
+3KW,3000 Metres Race Walk,Race Walks,3000-metres-race-walk

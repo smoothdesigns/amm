@@ -1,0 +1,78 @@
+/** @format */
+.amm-list-table-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 10px;
+}
+.amm-filter-container {
+	display: flex;
+	align-items: center;
+}
+.amm-filter-container label {
+	margin-right: 10px;
+}
+.wp-list-table .withdrawn-row {
+	background-color: #ffe0e0; /* Faded red */
+}
+.meeting-entry-status {
+	display: inline-block;
+	padding: 4px 8px;
+	border-radius: 4px;
+}
+.meeting-entry-status-OK {
+	background-color: #d4edda;
+	color: #28a745;
+}
+.meeting-entry-status-Withdrawn {
+	background-color: #f8d7da;
+	color: #dc3545;
+}
+.meeting-entry-status {
+	position: relative;
+	display: inline-block;
+}
+.meeting-entry-status:hover::before {
+	content: attr(data-tooltip); /* Use data-tooltip attribute */
+	position: absolute;
+	bottom: 120%;
+	left: 50%;
+	transform: translateX(-50%);
+	background-color: #333;
+	color: #fff;
+	padding: 8px;
+	border-radius: 4px;
+	font-size: 0.9em;
+	white-space: nowrap;
+	z-index: 1000;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.meeting-entry-status:hover::after {
+	content: "";
+	position: absolute;
+	bottom: 80%;
+	left: 50%;
+	transform: translateX(-50%);
+	border-width: 6px;
+	border-style: solid;
+	border-color: #333 transparent transparent transparent;
+	z-index: 1001;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.meeting-entry-status:hover::before,
+.meeting-entry-status:hover::after {
+	opacity: 1;
+	visibility: visible;
+}
+.widefat td,
+.widefat td ol,
+.widefat td p,
+.widefat td ul {
+	font-size: 13px;
+	line-height: 1.5em;
+	vertical-align: middle;
+}

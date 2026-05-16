@@ -1,0 +1,61 @@
+50m,50
+60m,60
+100m,100
+150m,150
+200m,200
+300m,300
+400m,400
+600m,600
+800m,800
+1000m,1000
+1200m,1200
+1500m,1500
+2000m,2000
+3000m,3000
+5000m,5000
+10000m,10000
+20000m,20000
+50m Hurdles,50H
+60m Hurdles,60H
+70m Hurdles,70H
+80m Hurdles,80H
+110m Hurdles 990cm,110HJ
+100m Hurdles,100H
+100m Hurdles 762cm,100HY
+110m Hurdles,110H
+110m Hurdles 914cm,110HY
+400m Hurdles 840cm,400HY
+400m Hurdles,400H
+2000m Steeple Chase,2KSC
+3000m Steeple Chase,3KSC
+Half Marathon,HMAR
+Marathon,MAR
+Long Jump,LJ
+Triple Jump,TJ
+High Jump,HJ
+Pole Vault,PV
+Ball Throw,BT
+Discus Throw,DT
+Hammer Throw,HT
+Javelin Throw,JT
+Shot Put,SP
+Decathlon,DEC
+Decathlon U20,DECJ
+Decathlon Boys,DECY
+Heptethlon,HEP
+Heptathlon Girls,HEPG
+Heptathlon 100mh 762cm,HEPY
+Heptathlon U20,HEPJ
+Heptathlon Boys,HEPB
+Pentathlon,PEN
+Pentathlon Girls,PENG
+Octathlon,OCT
+Octathlon Boys,OCTY
+4x100m Relay,4x1
+4x200m Relay,4x2
+4x400m Relay,4x4
+4x800m Relay,4x8
+4x1500m Relay,4x15
+Sprint Medley Relay,MEAD
+Distance Medley Relay,DISMEAD
+Mixed Relay,MIXREL
